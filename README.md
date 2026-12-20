@@ -76,16 +76,40 @@ Message --> rules.py --> Gemma 3 4B via Ollama --> checker.py --> app.py
 
 ## Project Files
 
+```
+PhishGuard-Family/
+├── README.md
+├── LICENSE
+├── .gitignore
+└── app/
+    ├── app.py
+    ├── checker.py
+    ├── rules.py
+    ├── prompts.py
+    ├── resources.py
+    ├── config.toml
+    ├── requirements.txt
+    ├── run_tests.py
+    ├── test_messages.json
+    ├── results.md
+    ├── phishguard-icon.png
+    ├── phishguard-mascot.png
+    └── (auto-generated .pyc files)
+```
+
 | File | What it does |
 |---|---|
-| `app.py` | The Streamlit app people see |
-| `checker.py` | Runs the rules, asks the model and merges the results |
-| `rules.py` | Scam rule checks that run before the AI |
-| `prompts.py` | The instructions given to the model, in six languages |
-| `resources.py` | Fixed "what to do" steps and privacy note in every language |
-| `config.toml` | Streamlit settings |
-| `requirements.txt` | The Python packages the project needs |
-| `assets/` | The logo and mascot images |
+| `app/app.py` | The Streamlit app people see |
+| `app/checker.py` | Runs the rules, asks the model and merges the results |
+| `app/rules.py` | Scam rule checks that run before the AI |
+| `app/prompts.py` | The instructions given to the model, in six languages |
+| `app/resources.py` | Fixed "what to do" steps and privacy note in every language |
+| `app/config.toml` | Streamlit settings |
+| `app/requirements.txt` | The Python packages the project needs |
+| `app/run_tests.py` | Runs the test messages through the checker |
+| `app/test_messages.json` | The test messages |
+| `app/results.md` | The test results |
+| `app/phishguard-icon.png`, `app/phishguard-mascot.png` | The logo and mascot images |
 | `LICENSE` | MIT license |
 
 ## How to Run It
@@ -97,10 +121,10 @@ You need Python 3.9 or newer and [Ollama](https://ollama.com/).
    ```
    ollama pull gemma3:4b
    ```
-3. Get the code:
+3. Get the code and go into the project folder:
    ```
    git clone https://github.com/mariyam-faisal/PhishGuard-Family.git
-   cd PhishGuard-Family
+   cd PhishGuard-Family/app
    ```
 4. Install the packages:
    ```
